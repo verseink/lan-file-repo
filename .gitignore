@@ -1,0 +1,18 @@
+# 运行时生成的东西
+配置.json
+仓库服务.log
+仓库/
+_测试仓库/
+
+# 上传与回收的中间产物
+*.part
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
